@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="CafeOnline-SystemAnalyst" version="24.7.17">
+  <diagram id="diag_y6l185zr" name="So do Kien truc 3 tang va Component Diagram">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="780" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="t" value="SƠ ĐỒ KIẾN TRÚC 3 TẦNG (3-TIER) &amp;amp; COMPONENT DIAGRAM" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Times New Roman;fontSize=16;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="20" y="14" width="1120" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1" value="TẦNG 1: PRESENTATION LAYER (REACT + TYPESCRIPT + TAILWIND CSS)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=1.5;verticalAlign=top;align=center;spacingTop=8;fontFamily=Times New Roman;fontSize=13.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="22" y="62" width="1116" height="178" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_store" value="&amp;lt;&amp;lt;Component&amp;gt;&amp;gt;&lt;br/&gt;&lt;b&gt;Giao diện Khách hàng&lt;/b&gt;&lt;br/&gt;(Thực đơn, Giỏ hàng,&lt;br/&gt;Đặt đơn &amp;amp; Theo dõi)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=12;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="44" y="110" width="250" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_staff" value="&amp;lt;&amp;lt;Component&amp;gt;&amp;gt;&lt;br/&gt;&lt;b&gt;Giao diện Nhân viên&lt;/b&gt;&lt;br/&gt;(Tiếp nhận đơn, Pha chế,&lt;br/&gt;Giao hàng &amp;amp; Thu COD)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=12;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="318" y="110" width="248" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_admin" value="&amp;lt;&amp;lt;Component&amp;gt;&amp;gt;&lt;br/&gt;&lt;b&gt;Giao diện Chủ quán&lt;/b&gt;&lt;br/&gt;(Thực đơn, Voucher,&lt;br/&gt;Nhân sự &amp;amp; Dashboard)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="590" y="110" width="248" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="c_http" value="&amp;lt;&amp;lt;Component&amp;gt;&amp;gt;&lt;br/&gt;&lt;b&gt;API &amp;amp; SignalR Client&lt;/b&gt;&lt;br/&gt;(Axios JWT &amp;amp; Kết nối&lt;br/&gt;WebSocket Realtime)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="862" y="110" width="254" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="t2" value="TẦNG 2: APPLICATION LAYER (ASP.NET CORE WEB API &amp;amp; SIGNALR)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=1.5;verticalAlign=top;align=center;spacingTop=8;fontFamily=Times New Roman;fontSize=13.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="22" y="314" width="1116" height="214" as="geometry"/>
+        </mxCell>
+        <mxCell id="b_auth" value="&amp;lt;&amp;lt;Component&amp;gt;&amp;gt;&lt;br/&gt;&lt;b&gt;Auth &amp;amp; Role Service&lt;/b&gt;&lt;br/&gt;(Đăng ký, JWT,&lt;br/&gt;Phân quyền 3 vai trò)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="42" y="364" width="200" height="142" as="geometry"/>
+        </mxCell>
+        <mxCell id="b_menu" value="&amp;lt;&amp;lt;Component&amp;gt;&amp;gt;&lt;br/&gt;&lt;b&gt;Menu &amp;amp; Voucher&lt;/b&gt;&lt;br/&gt;(Danh mục, Sản phẩm,&lt;br/&gt;Size/Topping, Voucher)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="260" y="364" width="200" height="142" as="geometry"/>
+        </mxCell>
+        <mxCell id="b_ord" value="&amp;lt;&amp;lt;Component&amp;gt;&amp;gt;&lt;br/&gt;&lt;b&gt;Order &amp;amp; Payment&lt;/b&gt;&lt;br/&gt;(Tự tính giá, Snapshot,&lt;br/&gt;Idempotency, VietQR)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=12;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="478" y="364" width="208" height="142" as="geometry"/>
+        </mxCell>
+        <mxCell id="b_hub" value="&amp;lt;&amp;lt;Component&amp;gt;&amp;gt;&lt;br/&gt;&lt;b&gt;SignalR OrderHub&lt;/b&gt;&lt;br/&gt;(Đẩy đơn mới &amp;amp;&lt;br/&gt;Trạng thái realtime)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=12;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="704" y="364" width="196" height="142" as="geometry"/>
+        </mxCell>
+        <mxCell id="b_rep" value="&amp;lt;&amp;lt;Component&amp;gt;&amp;gt;&lt;br/&gt;&lt;b&gt;Report &amp;amp; Export&lt;/b&gt;&lt;br/&gt;(Dashboard KPI,&lt;br/&gt;Xuất Excel &amp;amp; PDF)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="918" y="364" width="198" height="142" as="geometry"/>
+        </mxCell>
+        <mxCell id="t3" value="TẦNG 3: DATA LAYER (MICROSOFT SQL SERVER &amp;amp; ENTITY FRAMEWORK CORE)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=1.5;verticalAlign=top;align=center;spacingTop=8;fontFamily=Times New Roman;fontSize=13.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="22" y="600" width="1116" height="152" as="geometry"/>
+        </mxCell>
+        <mxCell id="d_ef" value="&amp;lt;&amp;lt;Component&amp;gt;&amp;gt;&lt;br/&gt;&lt;b&gt;CafeOnlineDbContext (EF Core)&lt;/b&gt;&lt;br/&gt;(Truy vấn tham số &amp;amp; Transaction)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="54" y="650" width="310" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="d_sql" value="&amp;lt;&amp;lt;Database&amp;gt;&amp;gt;&lt;br/&gt;&lt;b&gt;CafeOnlineDb (12 bảng 3NF)&lt;/b&gt;&lt;br/&gt;(Users, Products, Orders, Payments...)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=12;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="410" y="650" width="375" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="d_bak" value="&amp;lt;&amp;lt;Storage&amp;gt;&amp;gt;&lt;br/&gt;&lt;b&gt;Static Media &amp;amp; Backup&lt;/b&gt;&lt;br/&gt;(Ảnh sản phẩm &amp;amp; Sao lưu định kỳ)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=12;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="830" y="650" width="275" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="k1" value="HTTPS RESTful API (JSON / JWT)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;endArrow=block;endFill=1;fontFamily=Times New Roman;fontSize=12.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.33;exitY=1;entryX=0.33;entryY=0;" edge="1" parent="1" source="t1" target="t2">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="k2" value="WebSocket / SignalR (Realtime)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;endArrow=block;endFill=1;fontFamily=Times New Roman;fontSize=12.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.68;exitY=0;entryX=0.68;entryY=1;" edge="1" parent="1" source="t2" target="t1">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="k3" value="EF Core ORM / SQL Queries (ACID Transaction)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;endArrow=block;endFill=1;fontFamily=Times New Roman;fontSize=12.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="t2" target="t3">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

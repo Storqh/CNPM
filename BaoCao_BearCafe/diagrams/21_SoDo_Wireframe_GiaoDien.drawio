@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="CafeOnline-SystemAnalyst" version="24.7.17">
+  <diagram id="diag_ub6xn9xc" name="So do Wireframe Giao dien - 6 Man hinh">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1140" pageHeight="1380" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="t" value="SƠ ĐỒ WIREFRAME GIAO DIỆN – 06 MÀN HÌNH CHỨC NĂNG CHÍNH" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Times New Roman;fontSize=16;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="20" y="14" width="1100" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="w1" value="MH-01: Trang chủ &amp;amp; Thực đơn trực tuyến" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="22" y="60" width="536" height="410" as="geometry"/>
+        </mxCell>
+        <mxCell id="w1_nav" value="Quán Cà phê Trực tuyến | [ Tìm kiếm... ] | Giỏ (2)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="38" y="100" width="504" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="w1_cat" value="[ Tất cả ] [ Cà phê ] [ Trà sữa ] [ Trà trái cây ]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="38" y="144" width="504" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="w1_c1" value="[ Ảnh ]&lt;br/&gt;&lt;b&gt;Cà phê sữa đá&lt;/b&gt;&lt;br/&gt;35.000đ&lt;br/&gt;[ + Chọn món ]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="38" y="188" width="158" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="w1_c2" value="[ Ảnh ]&lt;br/&gt;&lt;b&gt;Trà đào cam sả&lt;/b&gt;&lt;br/&gt;45.000đ&lt;br/&gt;[ + Chọn món ]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="211" y="188" width="158" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="w1_c3" value="[ Ảnh ]&lt;br/&gt;&lt;b&gt;Matcha Latte&lt;/b&gt;&lt;br/&gt;48.000đ&lt;br/&gt;&lt;i&gt;(Tạm hết hàng)&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="384" y="188" width="158" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="w1_ft" value="Thanh giỏ hàng: 2 món — 98.000đ   [ Xem giỏ hàng → ]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="38" y="336" width="504" height="114" as="geometry"/>
+        </mxCell>
+        <mxCell id="w2" value="MH-02: Cửa sổ tùy chỉnh Kích cỡ &amp;amp; Topping" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="582" y="60" width="536" height="410" as="geometry"/>
+        </mxCell>
+        <mxCell id="w2_hdr" value="Cà phê sữa đá — Giá gốc: 35.000đ" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="598" y="100" width="504" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="w2_sz" value="&lt;b&gt;Chọn kích cỡ (Size):&lt;/b&gt;&lt;br/&gt;( ) Size S (+0đ)    (•) Size M (+5.000đ)    ( ) Size L (+10.000đ)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="598" y="150" width="504" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="w2_tp" value="&lt;b&gt;Chọn Topping (nhiều lựa chọn):&lt;/b&gt;&lt;br/&gt;[x] Trân châu đen (+8.000đ)    [ ] Kem cheese (+10.000đ)&lt;br/&gt;[ ] Thạch đào (+7.000đ)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="598" y="230" width="504" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="w2_nt" value="Ghi chú: [ Ít đá, 50% đường... ]    Số lượng: [ - ]  1  [ + ]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="598" y="328" width="504" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="w2_bt" value="THÊM VÀO GIỎ HÀNG – 48.000đ" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=12;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="598" y="396" width="504" height="54" as="geometry"/>
+        </mxCell>
+        <mxCell id="w3" value="MH-03: Đặt hàng &amp;amp; Thanh toán trực tuyến" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="22" y="496" width="536" height="420" as="geometry"/>
+        </mxCell>
+        <mxCell id="w3_tp" value="Nhận hàng:  [ • Giao tận nơi ]   [ ○ Đến quán lấy ]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="38" y="536" width="504" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="w3_ad" value="&lt;b&gt;Người nhận:&lt;/b&gt; Nguyễn Văn A | SĐT: 0901234567&lt;br/&gt;&lt;b&gt;Địa chỉ:&lt;/b&gt; 123 Lê Lợi, Quận 1, TP.HCM" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="38" y="582" width="504" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="w3_vc" value="Mã giảm giá (Voucher): [ CAFE10 ] [ Áp dụng ] → -10.000đ" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="38" y="658" width="504" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="w3_pm" value="&lt;b&gt;Phương thức thanh toán:&lt;/b&gt;&lt;br/&gt;(•) Quét mã VietQR   ( ) VNPay   ( ) Tiền mặt (COD)&lt;br/&gt;Tạm tính: 98.000đ | Giảm: -10.000đ | Ship: 15.000đ → &lt;b&gt;103.000đ&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="38" y="712" width="504" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="w3_bt" value="XÁC NHẬN ĐẶT HÀNG &amp;amp; THANH TOÁN" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=12;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="38" y="848" width="504" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="w4" value="MH-04: Theo dõi trạng thái đơn hàng (Realtime)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="582" y="496" width="536" height="420" as="geometry"/>
+        </mxCell>
+        <mxCell id="w4_hd" value="Đơn #CF261205-001 | Delivery | ĐÃ THANH TOÁN (VietQR)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="598" y="536" width="504" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="w4_s1" value="1. Chờ&lt;br/&gt;09:10 ✓" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="598" y="586" width="92" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="w4_s2" value="2. Nhận&lt;br/&gt;09:11 ✓" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="701" y="586" width="92" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="w4_s3" value="3. Pha&lt;br/&gt;09:13 •" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="804" y="586" width="92" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="w4_s4" value="4. Giao&lt;br/&gt;(Chờ)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="907" y="586" width="92" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="w4_s5" value="5. Xong&lt;br/&gt;(Chờ)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="586" width="92" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="w4_dt" value="&lt;b&gt;Hóa đơn điện tử (Price Snapshot):&lt;/b&gt;&lt;br/&gt;• 1x Cà phê sữa M (Trân châu, ít đá) — 48.000đ&lt;br/&gt;• 1x Trà đào cam sả L — 50.000đ&lt;br/&gt;Giảm (CAFE10): -10.000đ | Ship: 15.000đ | &lt;b&gt;Tổng: 103.000đ&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="598" y="666" width="504" height="166" as="geometry"/>
+        </mxCell>
+        <mxCell id="w4_ac" value="[ Xem hóa đơn ]   [ Đặt lại ]   [ Hủy (khi Pending) ]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="598" y="848" width="504" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="w5" value="MH-05: Hàng đợi xử lý đơn (Nhân viên quán)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="22" y="942" width="536" height="412" as="geometry"/>
+        </mxCell>
+        <mxCell id="w5_t" value="Chờ xác nhận (2) | Đang pha chế (2) | Đang giao (1)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="38" y="982" width="504" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="w5_o1" value="&lt;b&gt;#CF261205-002&lt;/b&gt; [Thu COD: 85.000đ] — Giao tận nơi&lt;br/&gt;2x Trà sữa trân châu Size M (Ít ngọt)&lt;br/&gt;[ Xác nhận đơn ]    [ Hủy đơn (nhập lý do) ]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="38" y="1032" width="504" height="134" as="geometry"/>
+        </mxCell>
+        <mxCell id="w5_o2" value="&lt;b&gt;#CF261205-001&lt;/b&gt; [Đã trả VietQR] — Giao tận nơi&lt;br/&gt;1x Cà phê sữa M (Trân châu), 1x Trà đào L&lt;br/&gt;[ Đang pha ]   [ Đang giao ]   [ In hóa đơn ]   [ Hoàn thành ]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="38" y="1184" width="504" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="w6" value="MH-06: Quản trị &amp;amp; Bảng điều khiển (Chủ quán)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontFamily=Times New Roman;fontSize=13;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="582" y="942" width="536" height="412" as="geometry"/>
+        </mxCell>
+        <mxCell id="w6_k1" value="&lt;b&gt;Doanh thu thuần&lt;/b&gt;&lt;br/&gt;4.850.000đ" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="598" y="982" width="160" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="w6_k2" value="&lt;b&gt;Đơn hoàn thành&lt;/b&gt;&lt;br/&gt;64 đơn" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="770" y="982" width="160" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="w6_k3" value="&lt;b&gt;Tỷ lệ hủy&lt;/b&gt;&lt;br/&gt;3,1%" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="942" y="982" width="160" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="w6_top" value="&lt;b&gt;Thống kê sản phẩm bán chạy (Hôm nay):&lt;/b&gt;&lt;br/&gt;1. Cà phê sữa đá — 42 ly (1.470.000đ)&lt;br/&gt;2. Trà đào cam sả — 35 ly (1.575.000đ)&lt;br/&gt;3. Bạc xỉu kem muối — 28 ly (1.176.000đ)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.0;fontFamily=Times New Roman;fontSize=11.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="598" y="1064" width="504" height="198" as="geometry"/>
+        </mxCell>
+        <mxCell id="w6_act" value="[ QL Thực đơn / Hết hàng ]  [ QL Voucher ]  [ Xuất Excel / PDF ]" style="rounded=1;arcSize=15;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=12;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="598" y="1280" width="504" height="54" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

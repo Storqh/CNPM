@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="CafeOnline-SystemAnalyst" version="24.7.17">
+  <diagram id="diag_h80xyg5u" name="So do CSDL Quan he - 12 Bang 3NF">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1180" pageHeight="1560" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="t" value="SƠ ĐỒ LƯỢC ĐỒ CƠ SỞ DỮ LIỆU QUAN HỆ (12 BẢNG 3NF) – CAFEONLINEDB" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Times New Roman;fontSize=16;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="20" y="14" width="1140" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_cat" value="Categories" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="26" y="66" width="290" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_cat_hdr" value="PK  CategoryId : INT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="26" y="94" width="290" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_cat_txt" value="UK  Name : NVARCHAR(100)&lt;br/&gt;DisplayOrder : INT&lt;br/&gt;IsActive : BIT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;align=left;spacingLeft=6;spacingRight=4;verticalAlign=top;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="26" y="118" width="290" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_prod" value="Products" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="426" y="66" width="315" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_prod_hdr" value="PK  ProductId : INT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="426" y="94" width="315" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_prod_txt" value="FK  CategoryId : INT&lt;br/&gt;Name : NVARCHAR(150)&lt;br/&gt;BasePrice : DECIMAL(18,2)&lt;br/&gt;IsAvailable / IsActive : BIT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;align=left;spacingLeft=6;spacingRight=4;verticalAlign=top;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="426" y="118" width="315" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_size" value="ProductSizes" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="852" y="66" width="302" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_size_hdr" value="PK  SizeId : INT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="852" y="94" width="302" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_size_txt" value="FK  ProductId : INT&lt;br/&gt;SizeName : NVARCHAR(30)&lt;br/&gt;ExtraPrice : DECIMAL(18,2)&lt;br/&gt;IsDefault : BIT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;align=left;spacingLeft=6;spacingRight=4;verticalAlign=top;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="852" y="118" width="302" height="86" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_user" value="Users" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="26" y="340" width="290" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_user_hdr" value="PK  UserId : BIGINT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="26" y="368" width="290" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_user_txt" value="FullName : NVARCHAR(100)&lt;br/&gt;UK  Email : VARCHAR(120)&lt;br/&gt;Phone : VARCHAR(20)&lt;br/&gt;PasswordHash : NVARCHAR(256)&lt;br/&gt;Role : VARCHAR(20)&lt;br/&gt;Address : NVARCHAR(255)&lt;br/&gt;IsActive : BIT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;align=left;spacingLeft=6;spacingRight=4;verticalAlign=top;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="26" y="392" width="290" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_cart" value="CartItems" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="426" y="340" width="315" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_cart_hdr" value="PK  CartItemId : BIGINT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="426" y="368" width="315" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_cart_txt" value="FK  UserId : BIGINT&lt;br/&gt;FK  ProductId : INT&lt;br/&gt;FK  SizeId : INT&lt;br/&gt;ToppingIdsJson : NVARCHAR&lt;br/&gt;Quantity : INT&lt;br/&gt;Note : NVARCHAR(250)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;align=left;spacingLeft=6;spacingRight=4;verticalAlign=top;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="426" y="392" width="315" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_vouch" value="Vouchers" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="852" y="340" width="302" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_vouch_hdr" value="PK  VoucherId : INT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="852" y="368" width="302" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_vouch_txt" value="UK  Code : VARCHAR(30)&lt;br/&gt;DiscountType : VARCHAR(15)&lt;br/&gt;DiscountValue : DECIMAL(18,2)&lt;br/&gt;MinOrderAmount : DECIMAL&lt;br/&gt;UsageLimit / UsedCount : INT&lt;br/&gt;StartDate / EndDate : DATETIME2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;align=left;spacingLeft=6;spacingRight=4;verticalAlign=top;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="852" y="392" width="302" height="122" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_ord" value="Orders" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="26" y="676" width="325" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_ord_hdr" value="PK  OrderId : BIGINT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="26" y="704" width="325" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_ord_txt" value="UK  OrderCode : VARCHAR(25)&lt;br/&gt;FK  UserId : BIGINT&lt;br/&gt;FK  VoucherId : INT (NULL)&lt;br/&gt;OrderType : Delivery|Pickup&lt;br/&gt;DeliveryAddress : NVARCHAR&lt;br/&gt;Subtotal / Discount / Ship&lt;br/&gt;TotalAmount : DECIMAL(18,2)&lt;br/&gt;Status / PaymentStatus&lt;br/&gt;UK  IdempotencyKey : VARCHAR" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;align=left;spacingLeft=6;spacingRight=4;verticalAlign=top;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="26" y="728" width="325" height="174" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_item" value="OrderItems" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="442" y="676" width="325" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_item_hdr" value="PK  OrderItemId : BIGINT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="442" y="704" width="325" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_item_txt" value="FK  OrderId : BIGINT&lt;br/&gt;FK  ProductId : INT&lt;br/&gt;ProductNameSnapshot : NVARCHAR&lt;br/&gt;SizeNameSnapshot : NVARCHAR&lt;br/&gt;UnitPriceSnapshot : DECIMAL&lt;br/&gt;Quantity : INT&lt;br/&gt;LineTotal : DECIMAL(18,2)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;align=left;spacingLeft=6;spacingRight=4;verticalAlign=top;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="442" y="728" width="325" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_top" value="Toppings" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="868" y="676" width="286" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_top_hdr" value="PK  ToppingId : INT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="868" y="704" width="286" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_top_txt" value="UK  Name : NVARCHAR(100)&lt;br/&gt;Price : DECIMAL(18,2)&lt;br/&gt;IsAvailable : BIT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;align=left;spacingLeft=6;spacingRight=4;verticalAlign=top;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="868" y="728" width="286" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_pay" value="Payments" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="26" y="1110" width="315" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_pay_hdr" value="PK  PaymentId : BIGINT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="26" y="1138" width="315" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_pay_txt" value="FK  OrderId : BIGINT&lt;br/&gt;Method : COD|VietQR|VNPay&lt;br/&gt;Amount : DECIMAL(18,2)&lt;br/&gt;Status : VARCHAR(20)&lt;br/&gt;TransactionRef : VARCHAR(100)&lt;br/&gt;UK  IdempotencyKey : VARCHAR&lt;br/&gt;PaidAt : DATETIME2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;align=left;spacingLeft=6;spacingRight=4;verticalAlign=top;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="26" y="1162" width="315" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_his" value="OrderStatusHistory" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="435" y="1110" width="315" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_his_hdr" value="PK  HistoryId : BIGINT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="435" y="1138" width="315" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_his_txt" value="FK  OrderId : BIGINT&lt;br/&gt;OldStatus / NewStatus&lt;br/&gt;FK  ChangedByUserId : BIGINT&lt;br/&gt;Note : NVARCHAR(300)&lt;br/&gt;ChangedAt : DATETIME2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;align=left;spacingLeft=6;spacingRight=4;verticalAlign=top;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="435" y="1162" width="315" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_oit" value="OrderItemToppings" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=12.5;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="830" y="1110" width="324" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_oit_hdr" value="PK  OrderItemToppingId : BIGINT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontStyle=1;fontColor=#000000;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="830" y="1138" width="324" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_oit_txt" value="FK  OrderItemId : BIGINT&lt;br/&gt;FK  ToppingId : INT&lt;br/&gt;ToppingNameSnapshot : NVARCHAR&lt;br/&gt;ToppingPriceSnapshot : DECIMAL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;align=left;spacingLeft=6;spacingRight=4;verticalAlign=top;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="830" y="1162" width="324" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="fk1" value="thuộc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;startArrow=ERone;endArrow=ERmany;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.40;" edge="1" parent="1" source="t_cat_txt" target="t_prod_txt">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="fk2" value="có size" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;startArrow=ERone;endArrow=ERmany;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.40;entryX=0;entryY=0.40;" edge="1" parent="1" source="t_prod_txt" target="t_size_txt">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="fk3" value="chọn" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;startArrow=ERone;endArrow=ERmany;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="t_prod_txt" target="t_cart">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="fk4" value="kích cỡ" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;startArrow=ERone;endArrow=ERmany;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.25;exitY=1;entryX=0.82;entryY=0;" edge="1" parent="1" source="t_size_txt" target="t_cart">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="928" y="272"/>
+              <mxPoint x="684" y="272"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk5" value="sở hữu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;startArrow=ERone;endArrow=ERmany;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.44;entryX=0;entryY=0.5;" edge="1" parent="1" source="t_user_txt" target="t_cart_txt">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="fk6" value="đặt đơn" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;startArrow=ERone;endArrow=ERmany;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.44;entryY=0;" edge="1" parent="1" source="t_user_txt" target="t_ord">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="fk7" value="áp mã" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;startArrow=ERzeroToOne;endArrow=ERmany;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.25;exitY=1;entryX=0.82;entryY=0;" edge="1" parent="1" source="t_vouch_txt" target="t_ord">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="928" y="598"/>
+              <mxPoint x="292" y="598"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk8" value="gồm món" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;startArrow=ERone;endArrow=ERmany;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.42;entryX=0;entryY=0.5;" edge="1" parent="1" source="t_ord_txt" target="t_item_txt">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="fk9" value="thanh toán" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;startArrow=ERone;endArrow=ERmany;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.42;exitY=1;entryX=0.44;entryY=0;" edge="1" parent="1" source="t_ord_txt" target="t_pay">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="fk10" value="ghi lịch sử" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;startArrow=ERone;endArrow=ERmany;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.80;exitY=1;entryX=0.35;entryY=0;" edge="1" parent="1" source="t_ord_txt" target="t_his">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="286" y="1005"/>
+              <mxPoint x="545" y="1005"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk11" value="kèm topping" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;startArrow=ERone;endArrow=ERmany;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.68;exitY=1;entryX=0.25;entryY=0;" edge="1" parent="1" source="t_item_txt" target="t_oit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="663" y="1005"/>
+              <mxPoint x="911" y="1005"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk12" value="tham chiếu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.3;startArrow=ERone;endArrow=ERmany;fontFamily=Times New Roman;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.62;entryY=0;" edge="1" parent="1" source="t_top_txt" target="t_oit">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

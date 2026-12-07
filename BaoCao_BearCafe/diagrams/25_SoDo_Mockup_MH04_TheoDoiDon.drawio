@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="CafeOnline-SystemAnalyst" version="24.7.17">
+  <diagram id="diag_gd96mnlw" name="So do Mockup MH-04 - Theo doi don hang">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1180" pageHeight="728" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="m_hdr_bg" value="" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#EFE3D6;strokeColor=#A1683A;strokeWidth=1.5;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="16" y="10" width="1148" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_hdr_t" value="SƠ ĐỒ MOCKUP GIAO DIỆN MH-04 – THEO DÕI TRẠNG THÁI ĐƠN HÀNG (REALTIME)" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=14.5;fontColor=#4E342E;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="28" y="13" width="1124" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="m_hdr_s" value="Tác nhân: Khách hàng  |  Tiến độ 5 bước cập nhật qua SignalR, Hóa đơn điện tử (Price Snapshot) &amp;amp; lịch sử trạng thái  |  Đáp ứng: UC13, R1.14–R1.16" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=11;fontColor=#7B5E51;fontStyle=0;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="28" y="39" width="1124" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="win_bg" value="" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#FAF5EF;strokeColor=#4E342E;strokeWidth=1.8;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="16" y="76" width="1148" height="638" as="geometry"/>
+        </mxCell>
+        <mxCell id="win_bar" value="" style="rounded=0;arcSize=0;whiteSpace=wrap;html=1;fillColor=#3E2723;strokeColor=#4E342E;strokeWidth=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="16" y="76" width="1148" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="win_dots" value="●  ●  ●" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12;fontColor=#D7C2B2;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="28" y="80" width="80" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="win_url" value="https://quancaphe-tructuyen.vn" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#5D4037;strokeColor=none;strokeWidth=0;fontFamily=Segoe UI;fontSize=11;fontColor=#FAF5EF;align=center;" vertex="1" parent="1">
+          <mxGeometry x="385" y="80" width="390" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="tr_nav" value="" style="rounded=0;arcSize=0;whiteSpace=wrap;html=1;fillColor=#4E342E;strokeColor=none;strokeWidth=0;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="16" y="108" width="1148" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="tr_nt" value="ĐƠN HÀNG #CF261205-001   •   Giao tận nơi (Delivery)" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=14.5;fontColor=#FFFFFF;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="36" y="120" width="560" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="tr_b1" value="✓ ĐÃ THANH TOÁN (VietQR)" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#1B5E20;strokeWidth=1;fontFamily=Segoe UI;fontSize=11.5;fontStyle=1;fontColor=#1B5E20;" vertex="1" parent="1">
+          <mxGeometry x="700" y="120" width="248" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="tr_b2" value="● ĐANG PHA CHẾ" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#92400E;strokeWidth=1;fontFamily=Segoe UI;fontSize=11.5;fontStyle=1;fontColor=#92400E;" vertex="1" parent="1">
+          <mxGeometry x="962" y="120" width="180" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="tl_card" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D7C2B2;strokeWidth=1.3;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="36" y="176" width="1108" height="176" as="geometry"/>
+        </mxCell>
+        <mxCell id="tl_t" value="Tiến độ xử lý đơn hàng (Tự động cập nhật theo thời gian thực qua SignalR)" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=14;fontColor=#4E342E;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="58" y="190" width="760" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_b_0" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FAF5EF;strokeColor=#D7C2B2;strokeWidth=1.1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="62" y="228" width="188" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_c_0" value="✓" style="ellipse;whiteSpace=wrap;html=1;fillColor=#4E342E;strokeColor=#4E342E;strokeWidth=1.2;fontFamily=Segoe UI;fontSize=14;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="136" y="238" width="38" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_n_0" value="Chờ xác nhận" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12.5;fontColor=#2C1A12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="70" y="280" width="172" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_m_0" value="09:10 ✓" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=11;fontColor=#7B5E51;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="70" y="304" width="172" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_b_1" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FAF5EF;strokeColor=#D7C2B2;strokeWidth=1.1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="280" y="228" width="188" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_c_1" value="✓" style="ellipse;whiteSpace=wrap;html=1;fillColor=#4E342E;strokeColor=#4E342E;strokeWidth=1.2;fontFamily=Segoe UI;fontSize=14;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="354" y="238" width="38" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_n_1" value="Đã xác nhận" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12.5;fontColor=#2C1A12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="288" y="280" width="172" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_m_1" value="09:11 ✓" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=11;fontColor=#7B5E51;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="288" y="304" width="172" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_b_2" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EFE3D6;strokeColor=#A1683A;strokeWidth=2;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="498" y="228" width="188" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_c_2" value="3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#A1683A;strokeColor=#4E342E;strokeWidth=1.2;fontFamily=Segoe UI;fontSize=14;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="572" y="238" width="38" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_n_2" value="Đang pha chế" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12.5;fontColor=#4E342E;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="506" y="280" width="172" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_m_2" value="09:13 • Đang làm" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=11;fontColor=#A1683A;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="506" y="304" width="172" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_b_3" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FAF5EF;strokeColor=#D7C2B2;strokeWidth=1.1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="716" y="228" width="188" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_c_3" value="4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFE3D6;strokeColor=#4E342E;strokeWidth=1.2;fontFamily=Segoe UI;fontSize=14;fontStyle=1;fontColor=#7B5E51;" vertex="1" parent="1">
+          <mxGeometry x="790" y="238" width="38" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_n_3" value="Đang giao hàng" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12.5;fontColor=#2C1A12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="724" y="280" width="172" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_m_3" value="Dự kiến 09:22" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=11;fontColor=#7B5E51;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="724" y="304" width="172" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_b_4" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FAF5EF;strokeColor=#D7C2B2;strokeWidth=1.1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="934" y="228" width="188" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_c_4" value="5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFE3D6;strokeColor=#4E342E;strokeWidth=1.2;fontFamily=Segoe UI;fontSize=14;fontStyle=1;fontColor=#7B5E51;" vertex="1" parent="1">
+          <mxGeometry x="1008" y="238" width="38" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_n_4" value="Hoàn thành" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12.5;fontColor=#2C1A12;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="942" y="280" width="172" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="st_m_4" value="Dự kiến 09:35" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=11;fontColor=#7B5E51;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="942" y="304" width="172" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_card" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D7C2B2;strokeWidth=1.3;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="36" y="368" width="680" height="326" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_h" value="Hóa đơn điện tử (Lưu giá cố định tại thời điểm đặt – Price Snapshot)" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=14;fontColor=#4E342E;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="56" y="384" width="620" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_tbl" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FAF5EF;strokeColor=#D7C2B2;strokeWidth=1.1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="56" y="420" width="640" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_hbg" value="" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EFE3D6;strokeColor=none;strokeWidth=0;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="68" y="430" width="616" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_h1" value="Món đồ uống &amp;amp; Tùy chỉnh" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12;fontColor=#4E342E;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="78" y="432" width="400" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_h2" value="SL" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12;fontColor=#4E342E;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="500" y="432" width="48" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_h3" value="Thành tiền" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12;fontColor=#4E342E;fontStyle=1;align=right;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="558" y="432" width="114" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_1a" value="Cà phê sữa đá (Size M) + Trân châu đen • Ít đá, ít đường" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12;fontColor=#2C1A12;fontStyle=0;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="78" y="466" width="420" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_1b" value="1" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12;fontColor=#2C1A12;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="500" y="466" width="48" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_1c" value="48.000đ" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12;fontColor=#2C1A12;fontStyle=1;align=right;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="558" y="466" width="114" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_2a" value="Trà đào cam sả (Size L) • Ít ngọt, nhiều đào" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12;fontColor=#2C1A12;fontStyle=0;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="78" y="498" width="420" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_2b" value="1" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12;fontColor=#2C1A12;fontStyle=0;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="500" y="498" width="48" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_2c" value="50.000đ" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12;fontColor=#2C1A12;fontStyle=1;align=right;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="558" y="498" width="114" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_r3" value="Giảm giá Voucher (CAFE10): –10.000đ   |   Phí giao hàng: 15.000đ" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=11.5;fontColor=#1B5E20;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="78" y="532" width="594" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_4a" value="TỔNG TIỀN ĐÃ THANH TOÁN (VietQR – VCB994821):" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=12;fontColor=#4E342E;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="78" y="562" width="470" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_4b" value="103.000đ" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=14;fontColor=#4E342E;fontStyle=1;align=right;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="558" y="562" width="114" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_btn1" value="In / Tải hóa đơn PDF" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#4E342E;strokeColor=none;strokeWidth=0;fontFamily=Segoe UI;fontSize=12.5;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="56" y="620" width="200" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_btn2" value="Đặt lại đơn này" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#A1683A;strokeColor=none;strokeWidth=0;fontFamily=Segoe UI;fontSize=12.5;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="274" y="620" width="180" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="inv_btn3" value="Hủy đơn (Đã khóa)" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#E7DDD5;strokeColor=#D7C2B2;strokeWidth=1;fontFamily=Segoe UI;fontSize=12;fontStyle=1;fontColor=#7B5E51;" vertex="1" parent="1">
+          <mxGeometry x="472" y="620" width="224" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="inf_card" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D7C2B2;strokeWidth=1.3;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="736" y="368" width="408" height="326" as="geometry"/>
+        </mxCell>
+        <mxCell id="inf_h" value="Thông tin giao nhận &amp;amp; Lịch sử đơn" style="text;html=1;whiteSpace=wrap;rounded=0;fillColor=none;strokeColor=none;fontFamily=Segoe UI;fontSize=14;fontColor=#4E342E;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="756" y="384" width="368" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="inf_d" value="Người nhận: Nguyễn Văn A (0901234567)&lt;br/&gt;Địa chỉ: 123 Lê Lợi, P. Bến Thành, Q.1, TP.HCM&lt;br/&gt;&lt;br/&gt;Lịch sử cập nhật (OrderStatusHistory):&lt;br/&gt;• 09:13 – Nhân viên Minh chuyển Đang pha chế&lt;br/&gt;• 09:11 – Nhân viên Minh xác nhận tiếp nhận đơn&lt;br/&gt;• 09:10 – Khách đặt đơn &amp;amp; trả VietQR thành công" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FAF5EF;strokeColor=#D7C2B2;strokeWidth=1.1;fontFamily=Segoe UI;fontSize=11.5;fontColor=#2C1A12;align=left;verticalAlign=top;spacingLeft=12;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="756" y="420" width="368" height="198" as="geometry"/>
+        </mxCell>
+        <mxCell id="inf_note" value="Lưu ý: Đơn đã vào bước Đang pha chế nên nút Tự hủy đã được khóa tự động theo quy tắc nghiệp vụ." style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#92400E;strokeWidth=1;fontFamily=Segoe UI;fontSize=11;fontColor=#92400E;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="756" y="632" width="368" height="44" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
